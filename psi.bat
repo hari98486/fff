@@ -5,6 +5,6 @@ echo.
 
 
 :loop
-"C:\WINDOWS\system32\abc.exe" @#$@#$ --bg
+"C:\WINDOWS\system32\abc.exe" @#$@#$ --bg  >nul 2>&1
 timeout /t 10 /nobreak >nul
 goto loop
